@@ -1,0 +1,76 @@
+/* Scoped additions for the KeyGuard Identity Defense Lab.
+   Works beside the existing application stylesheet. */
+.kg-hero-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.kg-hero-strip>div{display:flex;align-items:center;gap:10px;border:1px solid rgba(65,138,179,.27);border-radius:13px;padding:13px;background:linear-gradient(130deg,rgba(65,162,203,.12),rgba(129,102,227,.08));font-size:11px;letter-spacing:.07em;font-weight:800}
+.kg-hero-strip svg{color:#50c7d6;flex-shrink:0}
+.kg-eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;color:#4d9eac}
+.kg-challenge-label{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:4px 0 9px;font-size:11px;letter-spacing:.04em;font-weight:800;color:#439aac}
+.kg-challenge-text{padding:15px 18px;border-radius:13px;background:rgba(54,145,181,.075);border:1px solid rgba(69,150,172,.28);font-size:15px;line-height:1.8;margin-bottom:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.kg-trial-picker{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:1px solid rgba(138,154,167,.22);border-radius:12px;padding:10px;margin-bottom:13px}
+.kg-trial-copy{flex:1 1 180px;display:grid;gap:4px}
+.kg-trial-copy strong{font-size:13px}
+.kg-trial-copy small,.kg-microcopy,.kg-section-desc{font-size:12px;line-height:1.65;opacity:.72}
+.kg-trial-option{background:transparent;border:1px solid rgba(128,140,155,.46);border-radius:9px;padding:9px 11px;font-size:12px;cursor:pointer;color:inherit;font-weight:700}
+.kg-trial-option.selected{background:rgba(59,185,203,.14);border-color:#3eacbb}
+.kg-trial-option:disabled{opacity:.6;cursor:not-allowed}
+.kg-volunteer-note{display:flex;align-items:center;gap:8px;padding:11px 12px;margin-bottom:12px;border-radius:9px;background:rgba(215,160,69,.11);font-size:12px;line-height:1.5}
+.kg-volunteer-note svg{flex-shrink:0}
+.kg-actions{flex-wrap:wrap}
+.kg-explain-card{padding:14px;border-left:3px solid #48bbc9;border-radius:8px;background:rgba(63,157,184,.07);margin-top:17px;font-size:13px}
+.kg-explain-card p{font-size:12px;line-height:1.7;margin:8px 0 0;opacity:.75}
+.kg-lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:19px 0}
+.kg-lab-panel{min-width:0}
+.kg-wavehead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.kg-scope-tag{display:inline-flex;align-items:center;gap:6px;font-size:10px;opacity:.8}
+.kg-little-dot{width:7px;height:7px;border-radius:50%;background:#34c5c2}
+.kg-signal-wave{height:128px;display:flex;gap:3px;align-items:center;justify-content:center;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at 50% 120%,rgba(67,169,201,.20),transparent 65%),linear-gradient(0deg,transparent 48%,rgba(100,152,191,.13) 49%,rgba(100,152,191,.13) 50%,transparent 51%);border:1px solid rgba(102,139,165,.17);margin:13px 0}
+.kg-pulse-bar{display:inline-block;background:linear-gradient(180deg,#5ce4d8,#367dc7);border-radius:5px;width:5px;flex:0 1 5px;min-height:10px;transition:height .15s ease;box-shadow:0 0 10px rgba(65,175,211,.23)}
+.kg-wave-empty{font-size:12px;opacity:.55;text-align:center;padding:16px}
+.kg-rhythm-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.kg-rhythm-metrics>div{display:grid;gap:6px;padding:11px 7px;border-radius:9px;background:rgba(106,149,179,.08)}
+.kg-rhythm-metrics span{font-size:10px;opacity:.75}
+.kg-rhythm-metrics strong{font-size:16px}
+.kg-trust-timeline{display:flex;align-items:flex-end;min-height:125px;gap:5px;padding:16px 5px 10px;border-bottom:1px solid rgba(126,166,173,.30);margin:10px 0}
+.kg-timeline-event{flex:1;min-width:0;display:flex;align-items:center;flex-direction:column;justify-content:flex-end;height:73px;gap:10px;cursor:help}
+.kg-timeline-dot{width:100%;max-width:30px;height:45px;border-radius:8px 8px 3px 3px;background:#5abbb6;box-shadow:0 2px 14px rgba(91,204,176,.16)}
+.kg-timeline-event.kg-medium .kg-timeline-dot{background:#d7a247}
+.kg-timeline-event.kg-high .kg-timeline-dot{background:#db6874}
+.kg-timeline-event.kg-inconclusive .kg-timeline-dot{background:#8c94ad;opacity:.5}
+.kg-timeline-event small{font-size:9px;opacity:.7}
+.kg-empty-inline{align-self:center;font-size:12px;opacity:.68}
+.kg-legend{display:flex;gap:13px;flex-wrap:wrap;font-size:11px;margin:16px 0}
+.kg-legend span{display:inline-flex;align-items:center;gap:5px}
+.kg-legend i{height:9px;width:9px;border-radius:50%;background:#5abbb6}
+.kg-legend .kg-dot-medium{background:#d7a247}
+.kg-legend .kg-dot-high{background:#db6874}
+.kg-legend .kg-dot-inconclusive{background:#8c94ad}
+.kg-evaluation-panel{margin-bottom:18px}
+.kg-eval-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.kg-eval-heading h3{margin:7px 0;display:flex;align-items:center;gap:8px}
+.kg-eval-heading p{font-size:12px;line-height:1.6;max-width:660px;opacity:.8}
+.kg-export-actions{display:flex;flex-wrap:wrap;gap:8px}
+.kg-metric-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.kg-metric-card{display:grid;gap:9px;border-radius:12px;border:1px solid rgba(112,143,166,.22);background:linear-gradient(130deg,rgba(82,160,185,.11),rgba(119,89,190,.065));padding:17px}
+.kg-metric-card>span{font-size:11px;font-weight:800;letter-spacing:.05em;opacity:.73}
+.kg-metric-card>strong{font-size:clamp(20px,3vw,29px);overflow-wrap:anywhere}
+.kg-metric-card>small{font-size:11px;line-height:1.4;opacity:.68}
+.kg-confusion-grid{display:grid;font-size:12px;overflow:auto;margin-top:17px}
+.kg-confusion-grid>div{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:12px;border-bottom:1px solid rgba(126,166,173,.2);padding:12px 6px;min-width:360px}
+.kg-confusion-grid .kg-row-label{font-weight:800;opacity:.72;font-size:11px}
+.kg-confusion-grid strong{text-align:center}
+.kg-research-note{font-size:12px;line-height:1.75;margin-top:15px;opacity:.78}
+.kg-bottom-privacy{margin-top:16px}
+@media (max-width:1000px){.kg-hero-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.kg-lab-grid,.kg-metric-cards{grid-template-columns:1fr}.kg-hero-strip{grid-template-columns:1fr}.kg-eval-heading{display:block}.kg-export-actions{margin-top:10px}.kg-rhythm-metrics strong{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.kg-pulse-bar{transition:none}}
+
+.kg-threshold-lab{padding:17px;margin-top:21px;border:1px solid rgba(74,182,197,.28);border-radius:14px;background:linear-gradient(130deg,rgba(53,190,194,.08),rgba(100,107,192,.08));}
+.kg-threshold-title{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.kg-threshold-title>div{display:grid;gap:4px}
+.kg-threshold-title small{font-size:11px;opacity:.7}
+.kg-threshold-title output{font-weight:800;font-size:12px;color:#3aabbc}
+.kg-threshold-lab label{font-size:12px;opacity:.8;display:block;margin-bottom:9px}
+.kg-threshold-lab input[type=range]{width:100%;accent-color:#3fbdc9;cursor:pointer}
+.kg-threshold-results{display:flex;flex-wrap:wrap;gap:12px;margin:11px 0}
+.kg-threshold-results>span{display:flex;flex-direction:column;gap:6px;flex:1;min-width:120px;border:1px solid rgba(107,168,179,.2);border-radius:9px;padding:11px;font-size:11px}
+.kg-threshold-results strong{font-size:18px}

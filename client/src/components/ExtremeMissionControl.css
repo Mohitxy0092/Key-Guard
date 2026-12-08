@@ -1,0 +1,35 @@
+/* Scoped cyber-research cockpit, designed to coexist with the KeyGuard theme. */
+.kgx-mission-root{--kgx-cyan:#46d9ca;--kgx-rose:#ff8a9d;--kgx-gold:#e3bb69;margin:24px 0 28px;color:inherit}
+.kgx-mission-heading{padding:22px 24px;border-radius:20px;border:1px solid rgba(59,197,200,.3);background:radial-gradient(ellipse at top left,rgba(42,177,180,.2),transparent 54%),linear-gradient(130deg,rgba(17,42,62,.9),rgba(34,33,63,.86));display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.kgx-mission-heading h2{font-size:clamp(21px,3vw,30px);margin:8px 0;display:flex;align-items:center;gap:9px;color:#eafcff}
+.kgx-mission-heading h2 svg{color:var(--kgx-cyan)}
+.kgx-mission-heading p{font-size:13px;color:#b1cbd6;margin:0;line-height:1.5}
+.kgx-overline{font-size:10px;font-weight:900;letter-spacing:.19em;color:#6df2da}
+.kgx-receipt-button{display:inline-flex;align-items:center;gap:8px;background:#d4fbf7;color:#092635;border:0;border-radius:12px;padding:12px 14px;font-size:12px;font-weight:800;cursor:pointer;min-height:42px}
+.kgx-receipt-button:hover:not(:disabled){background:#f0fff9}.kgx-receipt-button:disabled{opacity:.45;cursor:not-allowed}
+.kgx-status-ribbon{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.kgx-status-ribbon>div{display:flex;gap:9px;align-items:center;flex-wrap:wrap;padding:14px 16px;border-radius:13px;border:1px solid rgba(125,181,200,.23);background:rgba(37,75,99,.11)}
+.kgx-status-ribbon svg{color:var(--kgx-cyan)}.kgx-status-ribbon span{font-size:11px;opacity:.7;flex:1 1 100px}.kgx-status-ribbon strong{font-size:13px}.kgx-trend-rising{color:#e3bb69}.kgx-trend-falling{color:#46d9ca}
+.kgx-note{font-size:11px;opacity:.75;line-height:1.65;margin:11px 0}
+.kgx-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:15px;margin:16px 0}
+.kgx-cockpit-panel{border:1px solid rgba(115,158,184,.25);background:linear-gradient(145deg,rgba(30,64,86,.12),rgba(27,42,73,.10));border-radius:16px;padding:18px;min-width:0;box-shadow:0 8px 25px rgba(7,17,33,.04)}
+.kgx-cockpit-panel>header{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}.kgx-cockpit-panel>header svg{color:var(--kgx-cyan);flex-shrink:0;margin-top:3px}
+.kgx-cockpit-panel h3{font-size:16px;margin:0 0 4px}.kgx-cockpit-panel header p{font-size:11px;opacity:.7;margin:0;line-height:1.4}
+.kgx-wide{grid-column:1/-1}.kgx-chart{width:100%;height:auto;display:block;max-height:310px}.kgx-scatter-dot{cursor:pointer;transition:r .2s ease,opacity .2s ease}.kgx-scatter-dot:focus{outline:2px solid #ecfafa}
+.kgx-legend{display:flex;gap:17px;flex-wrap:wrap;margin:8px 0;font-size:11px;opacity:.87}.kgx-legend>span{display:flex;align-items:center;gap:7px}.kgx-legend i{display:inline-block;width:9px;height:9px;border-radius:50%}
+.kgx-cinema-header,.kgx-record-top{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap;align-items:center}.kgx-cinema-header strong{font-size:11px;opacity:.7}
+.kgx-record-card{background:rgba(38,87,108,.1);border:1px solid rgba(75,167,181,.25);border-radius:14px;padding:15px;margin:12px 0}
+.kgx-record-top{font-size:11px;opacity:.85}.kgx-risk{font-weight:900;letter-spacing:.08em}.kgx-risk-low{color:#42bea6}.kgx-risk-medium{color:#b88c3f}.kgx-risk-high{color:#e48394}
+.kgx-record-number{font-size:clamp(32px,4vw,48px);font-weight:900;letter-spacing:-.05em;margin:15px 0}.kgx-record-number small{font-size:10px;font-weight:600;letter-spacing:normal;opacity:.6}
+.kgx-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.kgx-field{display:grid;gap:5px;min-width:0;padding:9px;border-radius:9px;background:rgba(124,157,175,.085)}.kgx-field small{opacity:.68;font-size:10px}.kgx-field strong{font-size:13px;overflow-wrap:anywhere}
+.kgx-case-explain{font-size:11px;line-height:1.7;opacity:.8;margin:12px 0 0}
+.kgx-cinema-controls{display:flex;gap:7px;flex-wrap:wrap}.kgx-cinema-controls button{border-radius:9px;border:1px solid rgba(130,160,174,.37);background:transparent;padding:8px 11px;color:inherit;cursor:pointer;font-size:11px;font-weight:800;display:inline-flex;align-items:center;gap:6px}.kgx-cinema-controls button:hover{background:rgba(83,154,185,.18)}.kgx-cinema-controls .kgx-play{background:rgba(61,196,188,.15);border-color:rgba(54,198,186,.4)}
+.kgx-empty{font-size:12px;opacity:.7;padding:38px 10px;text-align:center}.kgx-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.kgx-intervals{font-size:11px;line-height:1.65;opacity:.85;margin-top:13px}
+.kgx-spectrum{height:144px;display:flex;gap:9px;justify-content:center;align-items:end;margin:15px 0;background:repeating-linear-gradient(0deg,transparent,transparent 21px,rgba(125,165,183,.13) 22px);border-radius:12px;padding:12px}
+.kgx-spectrum>div{display:flex;flex-direction:column;align-items:center;justify-content:end;flex:1;height:100%;gap:6px}.kgx-spectrum i{width:100%;max-width:30px;border-radius:7px 7px 2px 2px;background:linear-gradient(180deg,#61f3d3,#358ac3);min-height:4px;box-shadow:0 0 11px rgba(50,180,204,.13)}.kgx-spectrum small{font-size:9px;opacity:.5}
+.kgx-bottom-caveat{display:flex;gap:11px;align-items:flex-start;background:rgba(216,166,72,.1);border:1px solid rgba(205,170,106,.28);padding:13px 15px;border-radius:12px}.kgx-bottom-caveat svg{color:#d8ae60;flex-shrink:0}.kgx-bottom-caveat p{font-size:11px;line-height:1.7;margin:0;opacity:.85}
+.kgx-forge{display:grid;gap:8px;border:1px solid rgba(72,167,193,.24);padding:13px;border-radius:12px;margin:12px 0;background:rgba(56,147,169,.08)}
+.kgx-forge>div{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap}.kgx-forge label{font-weight:900;font-size:11px;letter-spacing:.08em}.kgx-forge select{appearance:auto;border:1px solid rgba(117,178,185,.4);border-radius:8px;padding:7px 10px;font-size:12px;max-width:100%;background:#163746;color:#e9ffff}.kgx-forge p{font-size:11px;line-height:1.5;margin:0;opacity:.76}
+@media(max-width:850px){.kgx-grid{grid-template-columns:1fr}.kgx-wide{grid-column:auto}}
+@media(max-width:660px){.kgx-status-ribbon{grid-template-columns:1fr}.kgx-mission-heading{padding:17px}.kgx-cockpit-panel{padding:13px}.kgx-tiles{grid-template-columns:1fr 1fr}.kgx-field-grid{grid-template-columns:1fr 1fr}.kgx-cinema-controls button{flex:1;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.kgx-scatter-dot{transition:none}}
