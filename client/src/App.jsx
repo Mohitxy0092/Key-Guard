@@ -114,7 +114,7 @@ export default function App() {
         {page === 'activity' && <ActivityLog dashboard={dashboard}/>}
         {page === 'settings' && <Settings profile={profile} onReset={refresh} onStepUp={() => setStepUp(true)}/>}
         {page === 'admin' && user.role === 'admin' && <Admin onStepUp={() => setStepUp(true)}/>}
-        <footer className="content-footer"><span><Shield size={14}/> KeyGuard v1.0 — Continuous authentication research prototype</span><span>Privacy-first • MERN Stack</span></footer>
+        <footer className="content-footer"><span><Shield size={14}/> KeyGuard v1.0 — Continuous authentication research prototype</span><span>© 2026 Key Guard. All rights reserved.</span></footer>
       </main>
     </div>
     {stepUp && <StepUpDialog onVerified={() => {setStepUp(false); refresh();}} onLogout={signOutLocal}/>}
