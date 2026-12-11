@@ -28,7 +28,7 @@ export default function AuthScreen({ onAuth }) {
         <p>Continuous authentication that learns your unique typing rhythm and helps protect every moment of your session.</p>
         <div className="hero-features"><div><ShieldCheck size={18}/> Risk-aware session protection</div><div><Activity size={18}/> Real-time behavior insights</div><div><LockKeyhole size={18}/> Privacy-first by design</div></div>
       </div>
-      <div className="auth-feature-footer"><span className="mini-pulse"/> MERN • Statistical biometrics • Explainable decisions</div>
+      <div className="auth-feature-footer"><span className="mini-pulse"/>Statistical biometrics • Explainable decisions</div>
     </div>
     <div className="auth-right"><div className="auth-card"><div className="auth-card-icon"><Shield size={22}/></div>
       <div className="eyebrow">SECURE ACCESS</div>
